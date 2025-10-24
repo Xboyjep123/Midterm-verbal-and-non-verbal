@@ -1,0 +1,531 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Communication Quiz — 50 Questions</title>
+  <style>
+    :root{--bg:#f7f9fc;--card:#ffffff;--accent:#5b83a6;--accent-2:#c66767;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; background:var(--bg); color:#111}
+    header{background:linear-gradient(90deg,var(--accent) 0%, #7aa4c3 100%); color:white; padding:28px 18px; text-align:center}
+    header h1{margin:0;font-size:clamp(20px,3vw,32px)}
+    .container{max-width:980px;margin:28px auto;padding:18px}
+    .card{background:var(--card);border-radius:12px;box-shadow:0 6px 18px rgba(12,20,40,0.06);padding:18px}
+    .meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+    .meta .hint{color:var(--muted);font-size:14px}
+    form{display:block}
+    ol.questions{padding-left:18px;margin:0}
+    li.q{margin:18px 0;padding:12px;border-radius:8px;background:linear-gradient(180deg, rgba(235,240,246,0.6), rgba(255,255,255,0));}
+    .q h3{margin:0 0 8px 0;font-size:16px}
+    .choices{display:grid;gap:8px}
+    label.choice{display:flex;align-items:center;gap:10px;padding:8px;border-radius:8px;cursor:pointer}
+    input[type="radio"]{accent-color:var(--accent)}
+    .actions{display:flex;gap:12px;align-items:center;margin-top:12px}
+    button{background:var(--accent);color:white;border:none;padding:10px 14px;border-radius:8px;cursor:pointer}
+    button.secondary{background:#eef2f6;color:#111}
+    .result{margin-top:16px;padding:12px;border-radius:8px}
+    .correct{background:#e6ffef;border-left:4px solid #24a56a}
+    .wrong{background:#fff4f4;border-left:4px solid #e05252}
+    .answer-key{margin-top:12px;padding:12px;background:#fff;border-radius:8px}
+    footer{max-width:980px;margin:18px auto;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:600px){.meta{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Communication Quiz — 50 Multiple Choice Questions</h1>
+    <div style="margin-top:6px;opacity:.95">Verbal & Non-verbal Communication — Test your knowledge</div>
+  </header>  <div class="container">
+    <div class="card">
+      <div class="meta">
+        <div class="hint">50 questions — choose the best answer for each</div>
+        <div style="margin-left:auto;color:var(--muted)">Score shown after submit</div>
+      </div><form id="quizForm">
+    <ol class="questions">
+      <!-- Questions 1-50 -->
+
+      <!-- We'll generate the 50 questions as static HTML here -->
+
+      <li class="q"><h3>1. The word <i>communication</i> comes from the Latin word _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q1" value="A"> A. Communis</label>
+          <label class="choice"><input type="radio" name="q1" value="B"> B. Communicare</label>
+          <label class="choice"><input type="radio" name="q1" value="C"> C. Communicate</label>
+          <label class="choice"><input type="radio" name="q1" value="D"> D. Common</label>
+        </div></li>
+
+      <li class="q"><h3>2. What does the Latin word <i>communicare</i> mean?</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q2" value="A"> A. To talk</label>
+          <label class="choice"><input type="radio" name="q2" value="B"> B. To share, unite, or have things in common</label>
+          <label class="choice"><input type="radio" name="q2" value="C"> C. To listen carefully</label>
+          <label class="choice"><input type="radio" name="q2" value="D"> D. To deliver a message</label>
+        </div></li>
+
+      <li class="q"><h3>3. <i>Communis</i> means _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q3" value="A"> A. Communication</label>
+          <label class="choice"><input type="radio" name="q3" value="B"> B. Commonness</label>
+          <label class="choice"><input type="radio" name="q3" value="C"> C. Community</label>
+          <label class="choice"><input type="radio" name="q3" value="D"> D. Unity</label>
+        </div></li>
+
+      <li class="q"><h3>4. Communication is a dynamic process of _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q4" value="A"> A. Sending and receiving messages</label>
+          <label class="choice"><input type="radio" name="q4" value="B"> B. Writing only</label>
+          <label class="choice"><input type="radio" name="q4" value="C"> C. Listening only</label>
+          <label class="choice"><input type="radio" name="q4" value="D"> D. Reading and watching</label>
+        </div></li>
+
+      <li class="q"><h3>5. Who defined communication as “a process by which two or more people exchange ideas, facts, or feelings”?</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q5" value="A"> A. Rogers (1983)</label>
+          <label class="choice"><input type="radio" name="q5" value="B"> B. Leagans (1961)</label>
+          <label class="choice"><input type="radio" name="q5" value="C"> C. Shannon (1948)</label>
+          <label class="choice"><input type="radio" name="q5" value="D"> D. Barnlund (1970)</label>
+        </div></li>
+
+      <li class="q"><h3>6. According to Rogers (1983), communication is:</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q6" value="A"> A. Transmitting message from source to receiver</label>
+          <label class="choice"><input type="radio" name="q6" value="B"> B. Expressing emotions through gestures</label>
+          <label class="choice"><input type="radio" name="q6" value="C"> C. Reading and writing messages</label>
+          <label class="choice"><input type="radio" name="q6" value="D"> D. Sending emails</label>
+        </div></li>
+
+      <li class="q"><h3>7. Which of the following is <strong>not</strong> a purpose of communication?</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q7" value="A"> A. Sharing information</label>
+          <label class="choice"><input type="radio" name="q7" value="B"> B. Expressing emotions</label>
+          <label class="choice"><input type="radio" name="q7" value="C"> C. Destroying relationships</label>
+          <label class="choice"><input type="radio" name="q7" value="D"> D. Persuading others</label>
+        </div></li>
+
+      <li class="q"><h3>8. One main purpose of communication is _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q8" value="A"> A. To educate</label>
+          <label class="choice"><input type="radio" name="q8" value="B"> B. To ignore</label>
+          <label class="choice"><input type="radio" name="q8" value="C"> C. To confuse</label>
+          <label class="choice"><input type="radio" name="q8" value="D"> D. To isolate</label>
+        </div></li>
+
+      <li class="q"><h3>9. Which element of communication <strong>initiates</strong> the message?</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q9" value="A"> A. Receiver</label>
+          <label class="choice"><input type="radio" name="q9" value="B"> B. Sender</label>
+          <label class="choice"><input type="radio" name="q9" value="C"> C. Channel</label>
+          <label class="choice"><input type="radio" name="q9" value="D"> D. Context</label>
+        </div></li>
+
+      <li class="q"><h3>10. The content or idea being communicated is called the _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q10" value="A"> A. Message</label>
+          <label class="choice"><input type="radio" name="q10" value="B"> B. Encoding</label>
+          <label class="choice"><input type="radio" name="q10" value="C"> C. Feedback</label>
+          <label class="choice"><input type="radio" name="q10" value="D"> D. Noise</label>
+        </div></li>
+
+      <!-- 11-20 -->
+
+      <li class="q"><h3>11. Encoding means _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q11" value="A"> A. Receiving the message</label>
+          <label class="choice"><input type="radio" name="q11" value="B"> B. Sending the message</label>
+          <label class="choice"><input type="radio" name="q11" value="C"> C. Converting thoughts into a communicable form</label>
+          <label class="choice"><input type="radio" name="q11" value="D"> D. Giving feedback</label>
+        </div></li>
+
+      <li class="q"><h3>12. The medium or method used to transmit the message is called the _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q12" value="A"> A. Channel</label>
+          <label class="choice"><input type="radio" name="q12" value="B"> B. Context</label>
+          <label class="choice"><input type="radio" name="q12" value="C"> C. Noise</label>
+          <label class="choice"><input type="radio" name="q12" value="D"> D. Receiver</label>
+        </div></li>
+
+      <li class="q"><h3>13. The person who interprets and understands the message is the _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q13" value="A"> A. Sender</label>
+          <label class="choice"><input type="radio" name="q13" value="B"> B. Channel</label>
+          <label class="choice"><input type="radio" name="q13" value="C"> C. Receiver</label>
+          <label class="choice"><input type="radio" name="q13" value="D"> D. Feedback</label>
+        </div></li>
+
+      <li class="q"><h3>14. Decoding means _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q14" value="A"> A. Understanding and interpreting the message</label>
+          <label class="choice"><input type="radio" name="q14" value="B"> B. Writing a message</label>
+          <label class="choice"><input type="radio" name="q14" value="C"> C. Sending a message</label>
+          <label class="choice"><input type="radio" name="q14" value="D"> D. Blocking the message</label>
+        </div></li>
+
+      <li class="q"><h3>15. The response or reaction from the receiver is called _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q15" value="A"> A. Noise</label>
+          <label class="choice"><input type="radio" name="q15" value="B"> B. Feedback</label>
+          <label class="choice"><input type="radio" name="q15" value="C"> C. Channel</label>
+          <label class="choice"><input type="radio" name="q15" value="D"> D. Encoding</label>
+        </div></li>
+
+      <li class="q"><h3>16. Noise refers to _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q16" value="A"> A. A clear message</label>
+          <label class="choice"><input type="radio" name="q16" value="B"> B. Any interference that distorts the message</label>
+          <label class="choice"><input type="radio" name="q16" value="C"> C. Verbal discussion</label>
+          <label class="choice"><input type="radio" name="q16" value="D"> D. Active listening</label>
+        </div></li>
+
+      <li class="q"><h3>17. Which of the following can cause <strong>noise</strong> in communication?</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q17" value="A"> A. Physical noise</label>
+          <label class="choice"><input type="radio" name="q17" value="B"> B. Psychological noise</label>
+          <label class="choice"><input type="radio" name="q17" value="C"> C. Semantic confusion</label>
+          <label class="choice"><input type="radio" name="q17" value="D"> D. All of the above</label>
+        </div></li>
+
+      <li class="q"><h3>18. The environment and situation surrounding communication is called _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q18" value="A"> A. Context</label>
+          <label class="choice"><input type="radio" name="q18" value="B"> B. Channel</label>
+          <label class="choice"><input type="radio" name="q18" value="C"> C. Encoding</label>
+          <label class="choice"><input type="radio" name="q18" value="D"> D. Message</label>
+        </div></li>
+
+      <li class="q"><h3>19. A teacher explaining a lesson to students is an example of a _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q19" value="A"> A. Sender</label>
+          <label class="choice"><input type="radio" name="q19" value="B"> B. Receiver</label>
+          <label class="choice"><input type="radio" name="q19" value="C"> C. Context</label>
+          <label class="choice"><input type="radio" name="q19" value="D"> D. Feedback</label>
+        </div></li>
+
+      <li class="q"><h3>20. Which is an example of <strong>feedback</strong>?</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q20" value="A"> A. Nodding your head</label>
+          <label class="choice"><input type="radio" name="q20" value="B"> B. Ignoring the message</label>
+          <label class="choice"><input type="radio" name="q20" value="C"> C. Remaining silent</label>
+          <label class="choice"><input type="radio" name="q20" value="D"> D. Closing your eyes</label>
+        </div></li>
+
+      <!-- 21-30 -->
+
+      <li class="q"><h3>21. How many main types of communication are there?</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q21" value="A"> A. One</label>
+          <label class="choice"><input type="radio" name="q21" value="B"> B. Two</label>
+          <label class="choice"><input type="radio" name="q21" value="C"> C. Three</label>
+          <label class="choice"><input type="radio" name="q21" value="D"> D. Four</label>
+        </div></li>
+
+      <li class="q"><h3>22. The two types of communication are _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q22" value="A"> A. Verbal and Non-verbal</label>
+          <label class="choice"><input type="radio" name="q22" value="B"> B. Oral and Written</label>
+          <label class="choice"><input type="radio" name="q22" value="C"> C. Visual and Auditory</label>
+          <label class="choice"><input type="radio" name="q22" value="D"> D. Direct and Indirect</label>
+        </div></li>
+
+      <li class="q"><h3>23. Verbal communication involves _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q23" value="A"> A. Words</label>
+          <label class="choice"><input type="radio" name="q23" value="B"> B. Body language</label>
+          <label class="choice"><input type="radio" name="q23" value="C"> C. Eye contact</label>
+          <label class="choice"><input type="radio" name="q23" value="D"> D. Gestures</label>
+        </div></li>
+
+      <li class="q"><h3>24. Non-verbal communication involves _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q24" value="A"> A. Written words</label>
+          <label class="choice"><input type="radio" name="q24" value="B"> B. Spoken language</label>
+          <label class="choice"><input type="radio" name="q24" value="C"> C. Wordless messages</label>
+          <label class="choice"><input type="radio" name="q24" value="D"> D. Emails</label>
+        </div></li>
+
+      <li class="q"><h3>25. Verbal communication includes _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q25" value="A"> A. Speaking and writing</label>
+          <label class="choice"><input type="radio" name="q25" value="B"> B. Touching and gestures</label>
+          <label class="choice"><input type="radio" name="q25" value="C"> C. Posture and tone</label>
+          <label class="choice"><input type="radio" name="q25" value="D"> D. Appearance and movement</label>
+        </div></li>
+
+      <li class="q"><h3>26. Which of the following is a form of <strong>verbal communication</strong>?</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q26" value="A"> A. Letter writing</label>
+          <label class="choice"><input type="radio" name="q26" value="B"> B. Smiling</label>
+          <label class="choice"><input type="radio" name="q26" value="C"> C. Hand gestures</label>
+          <label class="choice"><input type="radio" name="q26" value="D"> D. Eye contact</label>
+        </div></li>
+
+      <li class="q"><h3>27. Which is <strong>not</strong> a verbal communication type?</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q27" value="A"> A. Oral</label>
+          <label class="choice"><input type="radio" name="q27" value="B"> B. Written</label>
+          <label class="choice"><input type="radio" name="q27" value="C"> C. Gesture</label>
+          <label class="choice"><input type="radio" name="q27" value="D"> D. Reading</label>
+        </div></li>
+
+      <li class="q"><h3>28. Oral communication involves _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q28" value="A"> A. Speaking and listening</label>
+          <label class="choice"><input type="radio" name="q28" value="B"> B. Writing only</label>
+          <label class="choice"><input type="radio" name="q28" value="C"> C. Reading only</label>
+          <label class="choice"><input type="radio" name="q28" value="D"> D. Sign language</label>
+        </div></li>
+
+      <li class="q"><h3>29. Written communication involves _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q29" value="A"> A. Body movements</label>
+          <label class="choice"><input type="radio" name="q29" value="B"> B. Speaking aloud</label>
+          <label class="choice"><input type="radio" name="q29" value="C"> C. Writing and reading</label>
+          <label class="choice"><input type="radio" name="q29" value="D"> D. Eye contact</label>
+        </div></li>
+
+      <li class="q"><h3>30. Group discussions and interviews are examples of _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q30" value="A"> A. Verbal communication</label>
+          <label class="choice"><input type="radio" name="q30" value="B"> B. Non-verbal communication</label>
+          <label class="choice"><input type="radio" name="q30" value="C"> C. Feedback</label>
+          <label class="choice"><input type="radio" name="q30" value="D"> D. Noise</label>
+        </div></li>
+
+      <!-- 31-40 -->
+
+      <li class="q"><h3>31. Non-verbal communication means communicating _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q31" value="A"> A. Using words</label>
+          <label class="choice"><input type="radio" name="q31" value="B"> B. Without words</label>
+          <label class="choice"><input type="radio" name="q31" value="C"> C. Through writing</label>
+          <label class="choice"><input type="radio" name="q31" value="D"> D. Through sound</label>
+        </div></li>
+
+      <li class="q"><h3>32. Which of the following is an example of <strong>non-verbal communication</strong>?</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q32" value="A"> A. Smiling</label>
+          <label class="choice"><input type="radio" name="q32" value="B"> B. Writing a letter</label>
+          <label class="choice"><input type="radio" name="q32" value="C"> C. Talking on the phone</label>
+          <label class="choice"><input type="radio" name="q32" value="D"> D. Sending an email</label>
+        </div></li>
+
+      <li class="q"><h3>33. Facial expressions are a type of _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q33" value="A"> A. Verbal communication</label>
+          <label class="choice"><input type="radio" name="q33" value="B"> B. Non-verbal communication</label>
+          <label class="choice"><input type="radio" name="q33" value="C"> C. Written communication</label>
+          <label class="choice"><input type="radio" name="q33" value="D"> D. Electronic communication</label>
+        </div></li>
+
+      <li class="q"><h3>34. Body language and posture are examples of _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q34" value="A"> A. Non-verbal communication</label>
+          <label class="choice"><input type="radio" name="q34" value="B"> B. Written messages</label>
+          <label class="choice"><input type="radio" name="q34" value="C"> C. Verbal communication</label>
+          <label class="choice"><input type="radio" name="q34" value="D"> D. Feedback</label>
+        </div></li>
+
+      <li class="q"><h3>35. Eye contact shows _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q35" value="A"> A. Attention and honesty</label>
+          <label class="choice"><input type="radio" name="q35" value="B"> B. Disinterest</label>
+          <label class="choice"><input type="radio" name="q35" value="C"> C. Anger only</label>
+          <label class="choice"><input type="radio" name="q35" value="D"> D. None of the above</label>
+        </div></li>
+
+      <li class="q"><h3>36. A gesture is _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q36" value="A"> A. A body movement expressing meaning</label>
+          <label class="choice"><input type="radio" name="q36" value="B"> B. A spoken word</label>
+          <label class="choice"><input type="radio" name="q36" value="C"> C. A written message</label>
+          <label class="choice"><input type="radio" name="q36" value="D"> D. A sound effect</label>
+        </div></li>
+
+      <li class="q"><h3>37. Non-verbal communication may include _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q37" value="A"> A. Tone and pitch of voice</label>
+          <label class="choice"><input type="radio" name="q37" value="B"> B. Dress and appearance</label>
+          <label class="choice"><input type="radio" name="q37" value="C"> C. Touch and facial expressions</label>
+          <label class="choice"><input type="radio" name="q37" value="D"> D. All of the above</label>
+        </div></li>
+
+      <li class="q"><h3>38. Nodding your head means _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q38" value="A"> A. No</label>
+          <label class="choice"><input type="radio" name="q38" value="B"> B. Yes</label>
+          <label class="choice"><input type="radio" name="q38" value="C"> C. Maybe</label>
+          <label class="choice"><input type="radio" name="q38" value="D"> D. Angry</label>
+        </div></li>
+
+      <li class="q"><h3>39. A smile usually communicates _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q39" value="A"> A. Sadness</label>
+          <label class="choice"><input type="radio" name="q39" value="B"> B. Happiness</label>
+          <label class="choice"><input type="radio" name="q39" value="C"> C. Anger</label>
+          <label class="choice"><input type="radio" name="q39" value="D"> D. Fear</label>
+        </div></li>
+
+      <li class="q"><h3>40. Non-verbal communication can complement _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q40" value="A"> A. Verbal communication</label>
+          <label class="choice"><input type="radio" name="q40" value="B"> B. Written communication</label>
+          <label class="choice"><input type="radio" name="q40" value="C"> C. Encoding</label>
+          <label class="choice"><input type="radio" name="q40" value="D"> D. Noise</label>
+        </div></li>
+
+      <!-- 41-50 -->
+
+      <li class="q"><h3>41. Which of the following is <strong>not</strong> an intent or purpose of communication?</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q41" value="A"> A. Educating</label>
+          <label class="choice"><input type="radio" name="q41" value="B"> B. Entertaining</label>
+          <label class="choice"><input type="radio" name="q41" value="C"> C. Building relationships</label>
+          <label class="choice"><input type="radio" name="q41" value="D"> D. Confusing others</label>
+        </div></li>
+
+      <li class="q"><h3>42. Expressing emotions is an example of _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q42" value="A"> A. Purpose of communication</label>
+          <label class="choice"><input type="radio" name="q42" value="B"> B. Noise in communication</label>
+          <label class="choice"><input type="radio" name="q42" value="C"> C. Non-verbal feedback</label>
+          <label class="choice"><input type="radio" name="q42" value="D"> D. Encoding</label>
+        </div></li>
+
+      <li class="q"><h3>43. Persuading means _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q43" value="A"> A. Convincing others to agree</label>
+          <label class="choice"><input type="radio" name="q43" value="B"> B. Avoiding communication</label>
+          <label class="choice"><input type="radio" name="q43" value="C"> C. Writing formal letters</label>
+          <label class="choice"><input type="radio" name="q43" value="D"> D. Ignoring ideas</label>
+        </div></li>
+
+      <li class="q"><h3>44. Educating through communication helps to _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q44" value="A"> A. Spread knowledge and understanding</label>
+          <label class="choice"><input type="radio" name="q44" value="B"> B. Cause misunderstanding</label>
+          <label class="choice"><input type="radio" name="q44" value="C"> C. Create barriers</label>
+          <label class="choice"><input type="radio" name="q44" value="D"> D. Reduce learning</label>
+        </div></li>
+
+      <li class="q"><h3>45. Entertaining is a form of communication that aims to _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q45" value="A"> A. Inform and relax people</label>
+          <label class="choice"><input type="radio" name="q45" value="B"> B. Confuse the listener</label>
+          <label class="choice"><input type="radio" name="q45" value="C"> C. Stop feedback</label>
+          <label class="choice"><input type="radio" name="q45" value="D"> D. Encode messages only</label>
+        </div></li>
+
+      <li class="q"><h3>46. Building relationships is achieved through _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q46" value="A"> A. Continuous and clear communication</label>
+          <label class="choice"><input type="radio" name="q46" value="B"> B. Avoiding communication</label>
+          <label class="choice"><input type="radio" name="q46" value="C"> C. Misunderstandings</label>
+          <label class="choice"><input type="radio" name="q46" value="D"> D. Noise</label>
+        </div></li>
+
+      <li class="q"><h3>47. Which of the following best describes <i>context</i>?</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q47" value="A"> A. The situation surrounding the communication</label>
+          <label class="choice"><input type="radio" name="q47" value="B"> B. The person sending the message</label>
+          <label class="choice"><input type="radio" name="q47" value="C"> C. The medium used</label>
+          <label class="choice"><input type="radio" name="q47" value="D"> D. The written format</label>
+        </div></li>
+
+      <li class="q"><h3>48. Which of the following can disrupt communication?</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q48" value="A"> A. Feedback</label>
+          <label class="choice"><input type="radio" name="q48" value="B"> B. Noise</label>
+          <label class="choice"><input type="radio" name="q48" value="C"> C. Encoding</label>
+          <label class="choice"><input type="radio" name="q48" value="D"> D. Context</label>
+        </div></li>
+
+      <li class="q"><h3>49. The communication process begins with _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q49" value="A"> A. Sender</label>
+          <label class="choice"><input type="radio" name="q49" value="B"> B. Receiver</label>
+          <label class="choice"><input type="radio" name="q49" value="C"> C. Feedback</label>
+          <label class="choice"><input type="radio" name="q49" value="D"> D. Noise</label>
+        </div></li>
+
+      <li class="q"><h3>50. The final stage of communication is _______.</h3>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="q50" value="A"> A. Encoding</label>
+          <label class="choice"><input type="radio" name="q50" value="B"> B. Feedback</label>
+          <label class="choice"><input type="radio" name="q50" value="C"> C. Channel</label>
+          <label class="choice"><input type="radio" name="q50" value="D"> D. Noise</label>
+        </div></li>
+
+    </ol>
+
+    <div class="actions">
+      <button type="button" id="submitBtn">Submit & Check Answers</button>
+      <button type="button" id="resetBtn" class="secondary">Reset</button>
+      <div style="margin-left:auto;color:var(--muted);font-size:14px">Tip: submit once you've answered all questions</div>
+    </div>
+
+    <div id="resultArea"></div>
+    <div id="answerKey" class="answer-key" style="display:none"></div>
+  </form>
+
+</div>
+
+  </div>  <footer>Created for study — Verbal & Non-Verbal Communication</footer>  <script>
+    // Correct answers map
+    const answers = {
+      q1: 'B', q2: 'B', q3: 'B', q4: 'A', q5: 'B', q6: 'A', q7: 'C', q8: 'A', q9: 'B', q10: 'A',
+      q11: 'C', q12: 'A', q13: 'C', q14: 'A', q15: 'B', q16: 'B', q17: 'D', q18: 'A', q19: 'A', q20: 'A',
+      q21: 'B', q22: 'A', q23: 'A', q24: 'C', q25: 'A', q26: 'A', q27: 'C', q28: 'A', q29: 'C', q30: 'A',
+      q31: 'B', q32: 'A', q33: 'B', q34: 'A', q35: 'A', q36: 'A', q37: 'D', q38: 'B', q39: 'B', q40: 'A',
+      q41: 'D', q42: 'A', q43: 'A', q44: 'A', q45: 'A', q46: 'A', q47: 'A', q48: 'B', q49: 'A', q50: 'B'
+    };
+
+    document.getElementById('submitBtn').addEventListener('click', ()=>{
+      const total = Object.keys(answers).length;
+      let score = 0;
+      const missing = [];
+
+      for(let i=1;i<=total;i++){
+        const name = 'q'+i;
+        const el = document.querySelector(`input[name="${name}"]:checked`);
+        if(!el){ missing.push(i); continue; }
+        if(el.value === answers[name]) score++;
+      }
+
+      const resultArea = document.getElementById('resultArea');
+      resultArea.innerHTML = '';
+      const rdiv = document.createElement('div');
+      rdiv.className = 'result card';
+      rdiv.innerHTML = `<strong>Score:</strong> ${score} / ${total} (${Math.round((score/total)*100)}%)`;
+      resultArea.appendChild(rdiv);
+
+      // Show detailed per-question feedback
+      const key = document.getElementById('answerKey');
+      let html = '<h4>Answers (correct choice)</h4><ol>';
+      for(let i=1;i<=total;i++){
+        html += `<li>Q${i}: ${answers['q'+i]}</li>`;
+      }
+      html += '</ol>';
+      key.innerHTML = html;
+      key.style.display = 'block';
+
+      if(missing.length>0){
+        const note = document.createElement('div');
+        note.style.marginTop='8px';
+        note.style.color='#b04';
+        note.textContent = 'You skipped questions: ' + missing.join(', ') + '. These were not counted.';
+        resultArea.appendChild(note);
+      }
+
+      // Scroll to results
+      resultArea.scrollIntoView({behavior:'smooth'});
+    });
+
+    document.getElementById('resetBtn').addEventListener('click', ()=>{
+      document.getElementById('quizForm').reset();
+      document.getElementById('resultArea').innerHTML='';
+      document.getElementById('answerKey').style.display='none';
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  </script></body>
+</html>
